@@ -1,0 +1,22 @@
+<html>
+<head>
+    <title>Password Toggle</title>
+    <script>
+        function togglePassword() {
+            var p = document.getElementById("pwd");
+            p.type = (p.type === "password") ? "text" : "password";
+        }
+    </script>
+</head>
+<body>
+    <h1>Password Visibility Toggle</h1>
+
+    <form>
+        Password:
+        <input type="password" id="pwd">
+        <br>
+        <input type="checkbox" onclick="togglePassword()"> Show Password
+    </form>
+
+</body>
+</html>

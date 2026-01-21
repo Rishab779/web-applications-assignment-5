@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>Date and factorial</title>
+    <script>
+        function displayDate() {
+            var today=new Date();
+            var day=today.getDate();
+            var month=today.getMonth()+1;
+            var year=today.getFullYear();
+            var fullDate=day+"/"+month+"/"+year;
+            document.getElementById("dateBox").value=fullDate;
+        }
+        function calculateFactorial() {
+            var n = prompt("Enter a number:");
+            var fact = 1;
+
+            if (n < 0) {
+                alert("Factorial is not defined for negative numbers.");
+                return;
+            }
+            for (var i = 1; i <= n; i++) {
+                fact = fact * i;
+            }
+            alert("Factorial of " + n + " is: " + fact);
+        }
+    </script>
+</head>
+<body>
+    <input type ="button" value="Display Date" onclick="displayDate()">
+    <input type="text" id="dateBox" readonly>
+    <input type ="button" value="Find Factorial" onclick="calculateFactorial()">
+</body>
+</html>
